@@ -1,4 +1,4 @@
-#  Team Blog 1  # 
+
 
 ## Introduction ## 
 Our group consists of Sammy (Lead Programmer), Brooke (Lead Artist), Dylan (Lead Director) and Andres (Lead Producer). We will be making a narrative-based detective/mystery RPG.
