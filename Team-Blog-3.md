@@ -2,6 +2,7 @@
 * Main character sprite created alongside some other art !
 * Minor coding implementation -> PC can now move around and the camera follows them !
 * Minor test dialogue has been written !
+* Start screen has been made !
 
 ## Goals ##
 * Create a Game Design Document ! 
@@ -15,7 +16,7 @@ We created a google doc that will be serving as our Game Design Document ! (Link
 https://docs.google.com/document/d/1aG8bj8E2CdxucVphWj6y7hXmTjBrZ9djt5FTGf73nSY/edit (its our GDD !! wow ~! look at it.)
 
 ### Iteration ###
-We began creating new, longer and more detailed mazes to use for our paper prototype. While doing this we started to flesh out the exact way mazes will become more complex, difficult and the visual aspect of how the player will choose their path. We decided to assist with the feel and comfort of the playtesters, we will be taping our paper mazes down so that the player feels more in control of their actions. Brooke also floated the idea of coloring the mazes later on, which would add some depth to the visual aspect. 
+We began creating new, longer and more detailed mazes to use for our paper prototype. While doing this we started to flesh out the exact way mazes will become more complex, difficult and the visual aspect of how the player will choose their path. We decided to assist with the feel and comfort of the playtesters, we will be taping our paper mazes down so that the player feels more in control of their actions. Brooke also floated the idea of coloring the mazes later on, which would add some depth to the visual aspect. We also started writing out some dialogue to add a bit more context for the prototype mazes. 
 
 Current iterated mazes V
 ![mazeiteration](https://github.com/advillota/Unraveled_Memories/assets/144855494/d5ddd005-f73d-4fde-9edd-edf6e517d923)
