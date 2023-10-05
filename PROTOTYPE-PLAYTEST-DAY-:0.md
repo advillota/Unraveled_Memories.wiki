@@ -43,3 +43,37 @@ Today we playtest our rough prototype from last post ! We had three rounds of pl
 * maze obstacles ?
 * final boss reverses maze upon completing ?
 * distracting visuals -> conversation flavor text, character based graphics, soundtracks ?
+
+# Playtest 2 !!! #
+
+## Round 1 ##
+* Player got into the voice acting
+* Player chose Manipulate !!
+* A bit confused on how the maze works
+* Took minor damage
+* Perhaps block off the paths for the non-chosen Tactic (will be done in digital version )
+* Longer mazes
+
+## Talk with Prof. Gabai ##
+* Not every maze needs to be the result of a decision
+* Mazes outside of decision (don't make a choice -> go to a maze, go from intro conversation into a maze which represents the conversation where you can choose path(s))
+* "Maze-versation"
+* Could you be interrogated / called out?
+* Think about maze shapes relating to how conversation is going (patterns and shapes not arbitrary)
+* Obstacles? Change of speed at certain moments? (Create tension)
+
+## Round 2 ##
+* Player chose intimidate (because hot sauce is hot)
+* Player hit wall a few times
+* Player thinks concept is interesting
+* Wants more clear correlation between story and mazes (which we will add with having the mazes represent conversation with text overlay / path design etc.)
+* Wants more branches / complexity
+* Multiple endings for a maze? Dylan suggested maybe a 'finish line' that vertically spans the whole screen
+* Feels more dialogue is needed for the prototype to make it easier for the player to envision how the game will play
+
+## Round 3 ##
+* Player chose intimidate
+* Successful maze NO DAMAGE WHAT !
+* Also suggested obstacles
+* more dialogue/fleshed out dialogue
+* path choice is tactic choice
