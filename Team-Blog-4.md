@@ -17,6 +17,7 @@ Change of scenery !! We are now at Taste of Szechuan instead of our usual meetin
 * Each different path will be a seperate dialogue option (flavor text)
 * Npc top text PC bottom text
 * Paths can converge before each tactic choice and will each have a final exit at the end
+* mazes may have obstacles of varying effect in the future (speed changes, physical obstacles etc)
 
 # Food Review #
 
