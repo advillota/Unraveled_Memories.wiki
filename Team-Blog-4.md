@@ -19,6 +19,10 @@ Change of scenery !! We are now at Taste of Szechuan instead of our usual meetin
 * Paths can converge before each tactic choice and will each have a final exit at the end
 * mazes may have obstacles of varying effect in the future (speed changes, physical obstacles etc)
 
+
+also our title screen is sick as hell look at this
+![titlescreen_original_size](https://github.com/advillota/Unraveled_Memories/assets/144855494/f5b794f6-5388-4ef3-922e-560103b494a1) great job Brooke !!!
+
 # Food Review #
 
 ( only 3 of us ate :c )
@@ -38,4 +42,8 @@ Change of scenery !! We are now at Taste of Szechuan instead of our usual meetin
 
 We destroyed these dishes. They were actually so good they were torn apart with ravenous hunger and we left nothing remaining. Shoutout Taste of Szechuan this might have to become a more frequent meeting place. 
 
+Evidence : 
+
+![Choqing Chicken](https://github.com/advillota/Unraveled_Memories/assets/144855494/f398e15d-5971-4fa5-bb65-641575e5197a)
+![beef w scallion](https://github.com/advillota/Unraveled_Memories/assets/144855494/17209a00-97ec-476a-9769-83a586367b8e)
 
