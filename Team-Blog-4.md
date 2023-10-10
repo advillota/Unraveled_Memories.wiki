@@ -23,15 +23,18 @@ Change of scenery !! We are now at Taste of Szechuan instead of our usual meetin
 ( only 3 of us ate :c )
 
 ## Choqing Chicken ##
-Andres - 9/10
-Dylan - 10/10
-Sammy - 9.5/10
+* Andres - 9/10
+* Dylan - 10/10
+* Sammy - 9.5/10
 
 
 
 ## Beef with Scallion ##
-Andres - 8.5/10
-Dylan - 9/10
-Sammy - 8.5/10 
+* Andres - 8.5/10
+* Dylan - 9/10
+* Sammy - 8.5/10 
+
+
+We destroyed these dishes. They were actually so good they were torn apart with ravenous hunger and we left nothing remaining. Shoutout Taste of Szechuan this might have to become a more frequent meeting place. 
 
 
