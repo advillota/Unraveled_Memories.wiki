@@ -77,3 +77,7 @@ Today we playtest our rough prototype from last post ! We had three rounds of pl
 * Also suggested obstacles
 * more dialogue/fleshed out dialogue
 * path choice is tactic choice
+
+# Digital Playtest 1 #
+
+## Round 1 ##
