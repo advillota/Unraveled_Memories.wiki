@@ -10,9 +10,11 @@
 
 
 
+# Meeting #
+
+This week we were unable to find a time to do our weekly group meeting due to midterms and other scheduling conflicts. Do not fear, your favorite game designers will return next week.
 
 
-
-instead enjoy this video of le fishe
+to appease the masses, enjoy this video of le fishe
 
 [![le fishe](http://img.youtube.com/vi/lPGipwoJiOM/0.jpg)](http://www.youtube.com/watch?v=lPGipwoJiOM)
