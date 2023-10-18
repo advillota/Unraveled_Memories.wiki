@@ -6,3 +6,4 @@
 * Town map fleshed out further
 * New button pngs
 
+No meet up this week due to schedule conflicts and midterms :(
