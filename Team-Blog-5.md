@@ -17,6 +17,6 @@ This week we intend to have a working digital tutorial implemented, complete wit
 This week we were unable to find a time to do our weekly group meeting due to midterms and other scheduling conflicts. Do not fear, your favorite game designers will return next week. 
 
 
-to appease the masses, enjoy this video of le fishe :3
+enjoy this video of le fishe :3
 
 [![le fishe](http://img.youtube.com/vi/lPGipwoJiOM/0.jpg)](http://www.youtube.com/watch?v=-K7beczegxU&t=0s)
