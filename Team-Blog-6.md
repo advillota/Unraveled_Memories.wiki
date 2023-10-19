@@ -8,5 +8,6 @@
 * Art for Saloon outside and general NPCs
 * More sloped diagonal tiles PERHAPS arches ?
 * Dialogue for mazes ASAP
+* Outline story a bit more
 
 # Progress #
