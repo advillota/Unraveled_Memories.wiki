@@ -22,3 +22,36 @@
 
 # Day 2 #
 
+## Player 1 ##
+
+* Talking to all NPC's 
+* Multiple times
+* Went into house
+* Found dialogue glitch NNOOOO (parents house right person)
+* Maybe implement dialogue log
+* Chose to interrogate
+* Dialogue glitch 2 (box stays up after mom convo)
+* Faster than the camera
+* up/down on diagonal sort of choppy
+* Maze maybe too long
+* Increased camera speed ?
+* Camera should not start until player starts moving
+* Accidentally took a path's ending backwards 
+* Thinks camera should be faster
+* Player model should be smaller or path bigger
+* Dialogue box maybe smaller
+* *enters house through front door* three times
+ 
+## Player 2 ##
+
+* Appreciates menu screen
+* tests out walking animations (wasd wasd wasd wasd wasd)
+* continuously talks to people
+* howdy central
+* enjoys our bugs for their humor (at least someone does)
+* leaving house nukes u to the start
+* highlights make player think button is hoverable
+* enjoys interragatin time
+* need time at the start
+* thought he was maze 
+* 
