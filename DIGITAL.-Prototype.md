@@ -54,4 +54,7 @@
 * enjoys interragatin time
 * need time at the start
 * thought he was maze 
+* should have obstacles
+* camera speed variable on player location on screen (further from kill zone more speed closer to kill zone less speed)
+* most of time should be spent on the left-ish side of the screen
 * 
