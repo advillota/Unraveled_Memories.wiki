@@ -6,6 +6,7 @@
 * Town map fleshed out further
 * New button pngs
 * Github project + roadmap created for Unraveled Memories
+* New dialogue boxes 
 
 
 # Goal #
