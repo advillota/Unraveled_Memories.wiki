@@ -15,6 +15,7 @@
 * More sloped diagonal tiles PERHAPS arches ?
 * Dialogue for mazes ASAP
 * Outline story a bit more
+* Bigger tiles
 
 # Meeting #
 
