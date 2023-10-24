@@ -4,7 +4,7 @@
 * Sammy implemented a rough digital prototype for this new design
 * Finalized a town map design (picture at end) 
 * Camera penalty removed
-* Timer penalty added
+* Timer penalty added (moving upwards, taking reputation damage at certain thresholds or if you leave the conversation)
 * Less diagonal pathing (due to art and programming constraints) 
 
 # Goals #
