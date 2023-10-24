@@ -1,13 +1,14 @@
 # Progress/Updates #
 * Overhauled maze system to feel more like a traditional maze + implement dialogue better (within the pathways)
+* Bela designed a prototype for the new design
 * Sammy implemented a rough digital prototype for this new design
-* Finalized a town map design
-* Dylan finished basic storyline outline
-* Brooke drew 2 npc's, a new cactus and a new house
-
+* Finalized a town map design (picture at end) 
+* Camera penalty removed
+* Timer penalty added
+* Less diagonal pathing (due to art and programming constraints) 
+* 
 
 # Goals #
-
 * Playtest Script Written
 * More depth to blogs :(
 * Implement tutorial maze fully
@@ -17,4 +18,11 @@
 * Outline story a bit more
 
 # Meeting #
+
+
+
+
+![townmap](https://github.com/advillota/Unraveled_Memories/assets/144855494/da90ccf0-073e-4886-9a2e-0210db4e2c68)
+
+
 
