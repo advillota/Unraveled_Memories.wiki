@@ -25,5 +25,6 @@
 
 ![townmap](https://github.com/advillota/Unraveled_Memories/assets/144855494/da90ccf0-073e-4886-9a2e-0210db4e2c68)
 
+![newMazeDesign](https://github.com/advillota/Unraveled_Memories/assets/144855494/44d75aa5-b351-416d-a1c6-e23a1540be8a)
 
 
