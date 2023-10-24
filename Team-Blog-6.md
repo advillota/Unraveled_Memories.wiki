@@ -1,4 +1,7 @@
-# Updates #
+# Progress/Updates #
+* Overhauled maze system to feel more like a traditional maze + implement dialogue better (within the pathways)
+* Sammy implemented a rough digital prototype for this new design
+* Finalized a town map design
 
 
 # Goals #
@@ -10,4 +13,4 @@
 * Dialogue for mazes ASAP
 * Outline story a bit more
 
-# Progress #
+# Meeting #
