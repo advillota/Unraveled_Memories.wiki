@@ -6,7 +6,6 @@
 * Camera penalty removed
 * Timer penalty added
 * Less diagonal pathing (due to art and programming constraints) 
-* 
 
 # Goals #
 * Playtest Script Written
