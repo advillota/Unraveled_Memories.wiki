@@ -1,6 +1,6 @@
 # Progress/Updates #
 * Overhauled maze system to feel more like a traditional maze + implement dialogue better (within the pathways)
-* Bela designed a prototype for the new design
+* Bela designed a prototype for the new design (picture at end)
 * Sammy implemented a rough digital prototype for this new design
 * Finalized a town map design (picture at end) 
 * Camera penalty removed
@@ -17,6 +17,8 @@
 * Outline story a bit more
 
 # Meeting #
+
+
 
 
 
