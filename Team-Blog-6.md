@@ -7,7 +7,7 @@
 * Timer penalty added (moving upwards, taking reputation damage at certain thresholds or if you leave the conversation)
 * Less diagonal pathing (due to art and programming constraints) 
 * GDD updated to fit our new vision 
-* Scrapped Tactics
+* Scrapped Tactics mechanic
 
 # Goals #
 * Playtest Script Written
