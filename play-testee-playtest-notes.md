@@ -17,3 +17,7 @@
 
 
 # Seasons Game #
+
+* team recorded play test w consent
+* decent amount of group interjection, understandable for paper prototype
+* seemed uncertain with answering some of his clarifying questions about the mechanics / what could be interacted with
