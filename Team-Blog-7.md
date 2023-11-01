@@ -1,10 +1,10 @@
-## Progress ##
+# Progress #
 * Saloon Exterior/base interior art finished !
 * Updates to playtesting script (more depth to questions, more questions)
 * Scenes designed + dialogue written 
 
 
-## Goals ##
+# Goals #
 
 * Write Dialogue
 * Design Scenes
@@ -12,7 +12,7 @@
 * Iterate playtesting script
 * Run a stranger playtest + take notes
 
-## Meeting Summary ##
+# Meeting Summary #
 
 Unfortunately this week has been another busy week. Sammy, our programmer, was unable to attend our weekly in person meeting so this week we focused mainly on things from a designer standpoint. We worked as a group to make updates to our playtesting script, making our questions more focused, and moving away from yes/no answers. We also included a warm up section for the playtester with some questions like "Have you ever made a game?", "What games do you like?" or "What do you think it means to be a playtester?". 
 
@@ -20,5 +20,5 @@ Afterwards, we worked on developing multiple key *scenes*. This meant we discuss
 
 At the moment we are still a bit stuck on how we want to be designing our mazes to best fit the story we have made as well as the enjoyment of the player. Its difficult to make choices feel more meaningful without increasing the scope by a somewhat large margin as the more the choices matter, the more they impact the story in different ways and the more we have to design and code. We still want the player to be invested in their actions when exploring the mazes, while keeping a somewhat similar overall story. Due to this as well as not having a full team together today, we decided that the most appropriate choice to meet the MPV deadline would be to finalize the overall story and get all the resources in order so that once we have decided how exactly to implement our mazes and subsequent maze dialogue, we can already have a story to design mazes off of and places to insert them. 
 
-# Stranger Playtest #
+## Stranger Playtest ##
 
