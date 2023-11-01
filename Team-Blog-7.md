@@ -22,5 +22,9 @@ At the moment we are still a bit stuck on how we want to be designing our mazes 
 
 # Stranger Playtest #
 
-As most of the group is busy this week, I (Andres, the producer) will be running a playtest on my own and recording the notes in a separate document as well as uploading them here. At first there was a bit of trouble as when I imported the project files into Godot, but through communicating with Sammy and his help, it was resolved and the game was able to run at its normal state. NOTES WILL BE UPDATED HERE AFTER RUNNING TEST
+As most of the group is busy this week, I (Andres, the producer) will be running a playtest on my own and recording the notes in a separate document as well as uploading them here. At first there was a bit of trouble as when I imported the project files into Godot, but through communicating with Sammy and his help, it was resolved and the game was able to run at its normal state. 
 
+
+![Splaytest1](https://github.com/advillota/Unraveled_Memories/assets/144855494/a65384a0-8c99-430e-b16d-aecbb8db53a9)
+
+![Splaytest2](https://github.com/advillota/Unraveled_Memories/assets/144855494/e9afa75d-28da-4b58-89bc-42eabb4c65c5)
