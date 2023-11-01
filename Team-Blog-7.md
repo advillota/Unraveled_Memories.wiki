@@ -20,5 +20,7 @@ Afterwards, we worked on developing multiple key *scenes*. This meant we discuss
 
 At the moment we are still a bit stuck on how we want to be designing our mazes to best fit the story we have made as well as the enjoyment of the player. Its difficult to make choices feel more meaningful without increasing the scope by a somewhat large margin as the more the choices matter, the more they impact the story in different ways and the more we have to design and code. We still want the player to be invested in their actions when exploring the mazes, while keeping a somewhat similar overall story. Due to this as well as not having a full team together today, we decided that the most appropriate choice to meet the MPV deadline would be to finalize the overall story and get all the resources in order so that once we have decided how exactly to implement our mazes and subsequent maze dialogue, we can already have a story to design mazes off of and places to insert them. 
 
-## Stranger Playtest ##
+# Stranger Playtest #
+
+As most of the group is busy this week, I (Andres, the producer) will be running a playtest on my own and recording the notes in a separate document as well as uploading them here. At first there was a bit of trouble as when I imported the project files into Godot, but through communicating with Sammy and his help, it was resolved and the game was able to run at its normal state. NOTES WILL BE UPDATED HERE AFTER RUNNING TEST
 
