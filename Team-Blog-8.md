@@ -24,5 +24,7 @@ Today we spent most of the meeting discussing the changes we made over the last 
 
 
 
-"You guys are my nakama" - Sammy
-"You guys, dont let the beast come out. rawr." - Sammy
+
+# Things Sammy said randomly with no context #
+* "You guys are my nakama" 
+* "You guys, dont let the beast come out. rawr." 
