@@ -27,7 +27,15 @@ For the ending, we narrowed down that the Final Boss *will* be the Mother. The m
 The rest of the meeting was spent working on code/dialogue, among casual discussion about the game - side story ideas, fun locations (cactus filled house) - and casual discussion about anything in general. By the end of the meeting, we had made some decent progress and are nearing MVP status. 
 
 
+![tent](https://github.com/advillota/Unraveled_Memories/assets/144855494/00547dec-689d-4396-93b4-ad19ff78159d)
+![townhall](https://github.com/advillota/Unraveled_Memories/assets/144855494/b96b7982-b666-4880-8c8f-7ab2606a8f3a)
+![tentInterior](https://github.com/advillota/Unraveled_Memories/assets/144855494/9772a8bb-2ede-4163-878a-077f8731ee6c)
+![homeMap(didn'tFinishBorder-Lazy)](https://github.com/advillota/Unraveled_Memories/assets/144855494/b493021f-8a45-481e-8209-3d03a1488342)
+
+
+
 ## Things Sammy said randomly with no context ##
 * "You guys are my nakama" 
 * "You guys, dont let the beast come out. rawr." 
 * "Thats what it means, to be a pro gamer. Dont quote that."
+* "I love opium. I eat it every day. With milk."
