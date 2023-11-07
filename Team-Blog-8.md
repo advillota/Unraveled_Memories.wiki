@@ -22,7 +22,7 @@
 
 Today we spent most of the meeting discussing the changes we made over the last week and what we should do moving forwards. A lot of our discussion revolved around what we want our ending to be. Some ideas we gave included catching the Final Boss red-handed, exiling them, arresting them, etc. We also started talking about how to implement each portion of the game (for example, where the Mom should be in the newly designed home building). After we had discussed for a little bit, we each started working independently on different parts of the game, such as dialogue writing, coding, story writing etc.
 
-By the end of the meeting, we determined the things left for us to do by the MVP are finish dialogue writing, the interior for the sheriff, and the implementation of these. 
+For the ending, we narrowed down that the Final Boss *will* be the Mother. The main character is meant to uncover this through self-reflection and connecting some dots, convince the sheriff to accompany them to the Mother to find proof, in which they find in her journal/notes. It will be found that she has been brainwashing/manipulating the town through her status as Town Doctor. This will serve as enough proof to confront the Mother, where she is defeated and brought to justice. 
 
 
 
