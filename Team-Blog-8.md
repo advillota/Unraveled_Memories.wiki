@@ -29,4 +29,4 @@ By the end of the meeting, we determined the things left for us to do by the MVP
 ## Things Sammy said randomly with no context ##
 * "You guys are my nakama" 
 * "You guys, dont let the beast come out. rawr." 
-* 
+* "Thats what it means, to be a pro gamer. Dont quote that."
