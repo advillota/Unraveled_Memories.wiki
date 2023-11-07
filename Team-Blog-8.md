@@ -24,6 +24,7 @@ Today we spent most of the meeting discussing the changes we made over the last 
 
 For the ending, we narrowed down that the Final Boss *will* be the Mother. The main character is meant to uncover this through self-reflection and connecting some dots, convince the sheriff to accompany them to the Mother to find proof, in which they find in her journal/notes. It will be found that she has been brainwashing/manipulating the town through her status as Town Doctor. This will serve as enough proof to confront the Mother, where she is defeated and brought to justice. 
 
+The rest of the meeting was spent working on code/dialogue, among casual discussion about the game - side story ideas, fun locations (cactus filled house) - and casual discussion about anything in general. By the end of the meeting, we had made some decent progress and are nearing MVP status. 
 
 
 ## Things Sammy said randomly with no context ##
