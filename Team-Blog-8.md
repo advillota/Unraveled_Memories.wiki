@@ -40,4 +40,3 @@ Examples of art below VVV
 * "You guys are my nakama" 
 * "You guys, dont let the beast come out. rawr." 
 * "Thats what it means, to be a pro gamer. Dont quote that."
-* "I love opium. I eat it every day. With milk."
