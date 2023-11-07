@@ -9,6 +9,7 @@
 * Building interiors implemented
 * Some building interior design done
 * New mazes designed
+* New characters designed
 
 # Goals #
 
@@ -19,7 +20,7 @@
 
 # Meeting Summary #
 
-Today we spent most of the meeting discussing the changes we made over the last week and what we should do moving forwards. A lot of our discussion revolved around what we want our ending to be
+Today we spent most of the meeting discussing the changes we made over the last week and what we should do moving forwards. A lot of our discussion revolved around what we want our ending to be. Some ideas we gave included catching the Final Boss red-handed, exiling them, arresting them, etc. We also started talking about how to implement each portion of the game (for example, where the Mom should be in the newly designed home building), and further working on unfinished other things. 
 
 
 
