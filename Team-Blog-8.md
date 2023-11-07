@@ -26,6 +26,8 @@ For the ending, we narrowed down that the Final Boss *will* be the Mother. The m
 
 The rest of the meeting was spent working on code/dialogue, among casual discussion about the game - side story ideas, fun locations (cactus filled house) - and casual discussion about anything in general. By the end of the meeting, we had made some decent progress and are nearing MVP status. 
 
+Examples of art below VVV
+
 
 ![tent](https://github.com/advillota/Unraveled_Memories/assets/144855494/00547dec-689d-4396-93b4-ad19ff78159d)
 ![townhall](https://github.com/advillota/Unraveled_Memories/assets/144855494/b96b7982-b666-4880-8c8f-7ab2606a8f3a)
