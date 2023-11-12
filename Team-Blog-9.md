@@ -10,6 +10,7 @@
 * Fixing the Harry speedrun exploit
 * Final investigation bugfix
 * Purgatory/blackspace room bugfix's
+* New event in town hall
 
 # Meeting #
 
