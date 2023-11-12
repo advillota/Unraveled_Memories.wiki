@@ -1,7 +1,12 @@
+# Updates/Progress #
+
+* Ran a few more playtests post-mvp
+* 
+
 # Goals #
 
 * Dialogue Updates
-* Maze iteration
+* Maze iteration (tiles + dialogue box)
 * Fixing the Harry speedrun exploit
 
 # Meeting #
