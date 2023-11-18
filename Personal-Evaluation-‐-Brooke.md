@@ -19,3 +19,7 @@ If I had more time, I would definitely expand on the town overall. The story wou
 
 ### What is the biggest lesson you've learned from working on this project?
 Although I made a game in a group before in Game Design I, I learned a lot from this project comparatively because my group and I were passionate about the game we were making. My biggest takeaway is the importance of teamwork in game design. Regardless of roles, as a group we all worked together to plan the design of the game and overall narrative. Working collaboratively was a much more pleasant experience compared to divvying up the work and parting ways. I think our ability to work together and listen to each other's ideas is what allowed our game to be successful. I understand that at a large studio, this type of collaboration isn't possible, but I think in a small studio it's beneficial to have people from each role offer their opinions on elements of the game to make it well rounded. I can see each of my teammates' ideas in the game and it's clear we couldn't have done it without each other.
+
+
+![buildings copy](https://github.com/advillota/Unraveled_Memories/assets/94722247/4fbdf85c-7e49-41ea-bc55-ce5de0a60ead)
+
