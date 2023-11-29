@@ -1,2 +1,30 @@
-# Producer #
+# What was your role on the project? #
+
+My role in this team is the Producer. I manage the blog, team workload, team meetings, moderated scope and kept everyone on track. This includes using things like GitHub's project manager and our team discord server to divvy out tasks and ensure these tasks are completed on time, takings notes during playtests and running playtests outside of our classroom. Asides from this, I also help support my team the best I can by taking on a portion of other tasks (such as dialogue/map/maze design) in order to keep everyone's workload as even as possible. 
+
+
+(github task manager)
+![image](https://github.com/advillota/Unraveled_Memories/assets/144855494/15142176-b6eb-42d4-a285-27237481196c)
+
+
+# What were your personal goals? #
+
+Upon taking this class and starting this game I was mainly aiming to gain experience developing a game in a team-based setting as well as improving my design skills (even if I was not officially a designer). I wanted to take this opportunity to further develop my interpersonal skills - which is usually something I struggle with - and also build material for my resume. I believe by taking on the role of producer I was able to work on this, and I was still able to practice designing many aspects of the game while trying to even workloads across my team. Another goal I had was to create a game I could look back on and be proud of my efforts, as I have only ever made short bitsy games in the span of a week, and short personal projects when I was younger that never reached completion. By working on Unraveled Memories, I believe this goal is attainable, as I really enjoy our game and the process of making it. In the future I hope to create more personal projects of my own at this level of scope (or more), and have the confidence/resources to take part in events like game jams (as I now have experience working in a team). 
+
+# What are 2-3 challenges you've faced so far, and how did you handle them? #
+
+The first challenge that came to mind when thinking about this question arose during our first stranger playtesting. The team was unable to meet at the same time to run a playtest, so I took on the responsibility of running the playtesting alone with a few playtesters and taking notes on their behavior/thoughts/opinions. As I am not the programmer, I had very little experience with Godot at this time, and I did not have the game files on my personal laptop. In order to run the playtests, I collaborated with our programmer (Sammy) to upload all the files to Github and pull them to my local files. Unfortunately, during this process something went wrong and the game was loading everything incorrectly/was unable to start. As we did not have time to meet in person to fix this, I spent around 5 hours messaging Sammy to try to find solutions for each issue, and researching Godot on my own. Piece by piece, I was able to figure out what was going wrong and was able to fix it in time for the playtest. 
+
+Another challenge was trying to ensure we were creating a proper vision of Unraveled Memories, while still staying within reasonable scope and keeping up with deadlines. In order to achieve this, I tried to check in with team members on progress, and how they feel about each task/changes. For example, we had to make a few cuts on things like environmental factors (at one point we had an idea of the town being built on an oasis) and gameplay elements (such as our original Tactics system, which ended up being a bit of a stretch on the scope). When we decided to keep things but designers were still struggling to complete everything on time, I stepped in to assist with the workload, writing things like the tutorial dialogue, NPC flavor dialogue, portions of the tent scene, and some maze design. 
+
+# What work do you have left to do for the finished game? #
+
+At the moment, we have a story beginning, middle and end. However, the story is a bit short, and we have some other character designs that we would like to implement (for example, the mayor and the town hall). Ideally by the final version we will be able to write some dialogue for the mayor and implement a scene + maze that fits into the story there. We also plan on making the interior of the building a bit more unique + add some furniture/npc's for flavor; such as the Saloon, which currently has no patrons and no furniture. We also want to write more unique dialogue for the NPC characters that are not as important, instead of the current cycling dialogue choices. Apart from these designs, there are some bugs to fix as well (infinite room, walking through walls, dialogue issues) to really clean up the game. We are also still missing music for the game, which Brooke has mentioned she will be searching for free-to-use assets. Ideally I am going to try to fill gaps wherever I am needed on each of these, while keeping the blogs updated with our progress. 
+
+# What else do you wish you could do if you had more time, resources, or help for the project? #
+
+If our current limitations on time/resources were not an issue, I would probably want to expand on nearly everything. I would want to deepen the storyline, add more characters and more events that really turn our twist into something less expected and more impactful. I would also want to expand on our town, adding more buildings, environmental aspects (oasis/wildlife/vegetation), and overall design of the town (town square/paths/lamps etc). This would lead to the town feeling more complete, and more realistic. After this, I would also want to iterate our mazes further, being able to include things like puzzles and obstacles that tie into the story/conversation to make the mazes more fun, and increase our level of creativity on the visual aspect of the maze, being able to cater it to be unique to the conversation/area/scene you are in. With more help we would also be able to create original music for our game, which would allow for us to focus the feel exactly as we want it. We would also be able to spend more time on bugfixes, ensuring we don't miss anything and polishing the game as much as possible.
+
+# What is the biggest lesson you've learned from working on this project? #
+
 
