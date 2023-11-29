@@ -23,3 +23,5 @@ I wish we could have fleshed out the story a bit more, and added more characters
 
 I think this project has taught me that organization is key. Many things that I had to do for this project would have been much harder to complete if I didn’t have some underlying plan for it. I wouldn’t have been able to work with any real focus, and what I needed to do would have a much hazier path to the end. My teammates were a big help with this. Without them, I don’t think I would have figured out the organizational tricks that made this game so much more tangible to me. I even learned the importance of simply organizing by delegating different duties to different people. The members of my team were crucial to the parts of the game they focused on, but they also inspired me to take some of their methods and use them for my part of the job.
 
+![dialoguesheet](https://github.com/advillota/Unraveled_Memories/assets/144946870/2ba2b6f3-50dc-403e-8385-c5fcec4af5f3)
+![picofstoryoutline](https://github.com/advillota/Unraveled_Memories/assets/144946870/ba07eed0-436d-4bb0-bfa6-bd797b30ddfb)
