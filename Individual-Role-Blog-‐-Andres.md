@@ -27,4 +27,4 @@ If our current limitations on time/resources were not an issue, I would probably
 
 # What is the biggest lesson you've learned from working on this project? #
 
-
+Working on this project has solidified a passion for game design for me. I have always loved games and playing them with friends, but I was always nervous about making my own game, and thus never pursued it outside of occasional dabbling in things like RPG maker and bitsy. Working together with a team and building something from scratch was a ton of fun, and has cemented game design as a potential career path for me. I now find myself wanting to create a personal project of my own, and continue making games regardless of my skillset. Thus, the biggest lesson I have learned from this experience is what one of my passions is, and to make a conscious effort to pursue it outside of this class in order to keep it alive and grow further as a game designer.
