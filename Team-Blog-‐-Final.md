@@ -2,7 +2,7 @@
 
 * Final Investigation Bugfix
 * Home furniture plan updated
-* 
+* Furniture Assets Created
 
 # Goals #
 
