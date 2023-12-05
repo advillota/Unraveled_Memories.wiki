@@ -4,6 +4,7 @@
 * Home furniture plan updated
 * Furniture Assets Created
 * New NPC's created
+* Amogus
 
 # Goals #
 
