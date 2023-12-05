@@ -1,6 +1,7 @@
 # Progress/Updates #
 
 * Final Investigation Bugfix
+* Home furniture plan updated
 * 
 
 # Goals #
