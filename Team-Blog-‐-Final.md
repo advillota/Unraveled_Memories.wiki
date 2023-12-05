@@ -12,4 +12,8 @@
 * Work on new scenes/dialogue
 
 # Meeting summary #
+* worked on pitch (details in story, new slides, more pictures, cut unesseccary things)
+* went thru gdd (cut old stuff [npc, reputation mechanic, other locations])
+* created new building layouts
+* 
 
