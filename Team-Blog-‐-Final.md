@@ -3,6 +3,7 @@
 * Final Investigation Bugfix
 * Home furniture plan updated
 * Furniture Assets Created
+* New NPC's created
 
 # Goals #
 
